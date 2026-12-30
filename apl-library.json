@@ -1,0 +1,20 @@
+{
+  "name": "dipo",
+  "package": "dipo",
+  "version": "1.0.0",
+  "title": "مكتبة dipo للغة APL",
+  "description": "مكتبة dipo للغة APL. كلمات عربية للغة APL تلف حزمة dipo.",
+  "entry": "dipo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dipo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dipo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dipo"
+}
